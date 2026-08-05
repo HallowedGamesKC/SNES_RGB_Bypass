@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "SNES_RGBAmp-eagle-import") (type "KiCad") (uri "${KIPRJMOD}/SNES_RGBAmp-eagle-import.kicad_sym") (options "") (descr ""))
+)

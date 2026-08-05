@@ -1,0 +1,14 @@
+# KiCad temporary lock files
+*.lck
+
+# KiCad user-specific preferences
+*.kicad_prl
+
+# KiCad automatic backups and local history
+*-backups/
+.history/
+
+# Legacy backup files
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
